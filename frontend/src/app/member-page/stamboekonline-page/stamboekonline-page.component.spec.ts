@@ -1,20 +1,20 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { FalcooPageComponent } from './falcoo-page.component';
+import { StamboekonlinePageComponent } from './stamboekonline-page.component';
 
-describe('FalcooPageComponent', () => {
-  let component: FalcooPageComponent;
-  let fixture: ComponentFixture<FalcooPageComponent>;
+describe('StamboekonlinePageComponent', () => {
+  let component: StamboekonlinePageComponent;
+  let fixture: ComponentFixture<StamboekonlinePageComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ FalcooPageComponent ]
+      declarations: [ StamboekonlinePageComponent ]
     })
     .compileComponents();
   });
 
   beforeEach(() => {
-    fixture = TestBed.createComponent(FalcooPageComponent);
+    fixture = TestBed.createComponent(StamboekonlinePageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

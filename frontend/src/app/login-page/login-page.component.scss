@@ -59,7 +59,7 @@ h1 {
     margin: 0 auto;
 }
 
-.falcoo-login-content {
+.stamboekonline-login-content {
     flex-grow: 1;
     flex-shrink: 1;
     padding-left: 30px;
@@ -70,14 +70,14 @@ h1 {
     border-left: 1px solid rgba(0, 0, 0, 0.15);
 }
 
-.falcoo-buttons {
+.stamboekonline-buttons {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 5px;
 }
 
-.falcoo-button {
+.stamboekonline-button {
     flex-grow: 1;
     flex-shrink: 1;
 }
@@ -92,7 +92,7 @@ h1 {
 }
 
 .portal-login-content > h2,
-.falcoo-login-content > h2,
+.stamboekonline-login-content > h2,
 .other-content > h2 {
     margin-top: 0;
     color: #000;
@@ -106,7 +106,7 @@ h1 {
     }
 
     .portal-login-content,
-    .falcoo-login-content,
+    .stamboekonline-login-content,
     .other-content {
         padding-left: 0;
         padding-right: 0;
@@ -114,7 +114,7 @@ h1 {
     }
 
     .portal-login-content,
-    .falcoo-login-content {
+    .stamboekonline-login-content {
         margin-bottom: 30px;
     }
 }
