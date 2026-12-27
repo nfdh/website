@@ -80,7 +80,7 @@ import { SignupsPageComponent } from './member-page/signups-page/signups-page.co
 import { ViewSignupPageComponent } from './member-page/signups-page/view-signup-page/view-signup-page.component';
 import { VerzondenPageComponent as InschrijvenVerzondenPageComponent } from './lid-worden-page/inschrijven-page/verzonden-page/verzonden-page.component';
 import { NewPasswordPageComponent } from './login-page/new-password-page/new-password-page.component';
-import { FalcooPageComponent } from './member-page/falcoo-page/falcoo-page.component';
+import { StamboekonlinePageComponent } from './member-page/stamboekonline-page/stamboekonline-page.component';
 import { ProtocollenCLPageComponent } from './member-page/protocollen-clpage/protocollen-clpage.component';
 import { InstructieRvoMachtigingComponent } from './lid-worden-page/inschrijven-page/instructie-rvo-machtiging/instructie-rvo-machtiging.component';
 import { MobileMenuComponent } from './mobile-menu/mobile-menu.component';
@@ -123,7 +123,7 @@ import { MobileMenuComponent } from './mobile-menu/mobile-menu.component';
     SignupsPageComponent,
     ViewSignupPageComponent,
     NewPasswordPageComponent,
-    FalcooPageComponent,
+    StamboekonlinePageComponent,
     ProtocollenCLPageComponent,
     InstructieRvoMachtigingComponent,
     MobileMenuComponent
